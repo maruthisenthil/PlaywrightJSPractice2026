@@ -1,0 +1,20 @@
+{
+  "name": "playwrightjan2026practice",
+  "version": "1.0.0",
+  "description": "this is my Javascript practice project to move on with Playwright",
+  "main": "index.js",
+  "type": "module", 
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/maruthisenthil/PlaywrightJSPractice2026.git"
+  },
+  "author": "Senthil",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/maruthisenthil/PlaywrightJSPractice2026/issues"
+  },
+  "homepage": "https://github.com/maruthisenthil/PlaywrightJSPractice2026#readme"
+}
